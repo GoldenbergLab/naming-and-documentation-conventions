@@ -37,12 +37,26 @@ Some examples:
 
 Starting keywords include:
 
-- `task`: refers to JavaScript/MATLAB/Python tasks
+- `task`: refers to JavaScript/MATLAB/Python tasks (a single experimental stimulus/task
+  presentation, usually jsPsych-based)
 - `analysis`: all sorts of analysis and data processing
-- `model`: a computational model 
+- `model`: a computational model
 - `download`: scripts for downloading data
 - `class`: code and data associated with classes that were taken by the lab
-- `tools`: general tools associated with the lab
+- `tools`: general tools associated with the lab (including bots, support scripts, and
+  other automation — if it's not a one-off analysis/task/model, it's probably `tools`)
+- `app`: a full interactive application or platform meant to be used on an ongoing basis
+  (e.g. a web app running in production), as opposed to a single `task`'s stimulus
+  presentation
+
+When in doubt, pick the closest fit from this list rather than inventing a new keyword —
+the point is a small, predictable set of categories, not an exhaustive taxonomy.
+
+**Shared/general-lab repos (no single project lead):** some repos are lab-wide resources
+rather than one person's project — e.g. `tools-hbs-grid` (Grid access guides), course
+materials (`class-nlp-sp290`), or the project templates themselves. These are exempt from
+the `[LEADNAME]` requirement; keep the `[KEYWORD]-description` structure but drop the
+trailing name.
 
 
 Here are some examples for bad names:
@@ -72,6 +86,12 @@ of the project instead.
 
 - :white_check_mark: `amplification-analysis`
 - :no_entry_sign: `amplification-analysis-10-02` or `amplification-analysis-v1`
+
+A trailing year or number is fine when it names a genuinely **distinct instance** of a
+recurring thing, not a revision of one evolving project — e.g. `class-fast-ai-2023` (that
+year's course offering) or `...-2nd-pilot-...` (a separate pilot phase, not pilot v2 of the
+same data). If the next iteration would just replace this repo's content, that's a version
+and belongs in releases, not the name.
 
 ### Branch Names
 
